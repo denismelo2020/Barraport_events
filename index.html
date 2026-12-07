@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barraport Events</title>
-<meta name="claude:search" content="Website da Barraport Events, representante em Portugal da Believi Focus, estúdio de fotografia e filme de casamento. Mostra serviços, temporadas de 2027, como funciona a reserva e um formulário de contacto por WhatsApp. Visual azul azulejo com ilustração de uma quinta ao pôr do sol, em português, inglês e espanhol.">
+<meta name="claude:search" content="Website da Barraport Events, representante em Portugal da Believi Focus, estúdio de fotografia e filme de casamento. Mostra serviços, temporadas de 2027, como funciona a reserva e um formulário de contacto por WhatsApp. Visual em tons pastel (rosa, azul-bebé, verde-salva, lilás) com ilustração de uma quinta ao entardecer, em português, inglês e espanhol.">
 <meta name="description" content="Barraport Events: representante exclusivo da Believi Focus em Portugal. Fotografia e filme de casamento, sessões pré-casamento, família e casal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion, hushed and elegant
-   IDEA a Portuguese azulejo panel framing a wedding photograph
-   PICTURE illustrated quinta at golden hour inside a tiled frame, with viewfinder marks
-   COLOUR white / deep night, cobalt azulejo, warm sun gold accent
+/* VOICE occasion, light and airy
+   IDEA a pastel wedding album: soft paper, sugared-almond colours, a framed print
+   PICTURE illustrated quinta at a pastel dusk inside a soft tile frame, floating colour circles
+   COLOUR warm paper / plum night; blush, powder blue, sage, lilac, butter; dusty rose accent
    TYPE Cormorant Garamond + Figtree
    LAYOUT laptop: title band across top, scene full width beneath; phone: title, scene, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1530);--ink:light-dark(#14203f,#eef2fb);--soft:light-dark(#4a5677,#b7c2dd);--cob:light-dark(#1f45a8,#7d9cf0);--cobd:light-dark(#173582,#5b7fe0);--tile:light-dark(#eef2fb,#13204a);--gold:#f2b43c;--line:light-dark(#d9e0f0,#25346a)}
+:root{color-scheme:light dark;--bg:light-dark(#fffaf7,#262029);--ink:light-dark(#3d3442,#f6eef1);--soft:light-dark(#6e6372,#cdbfc8);--cob:light-dark(#a3566a,#eaa9b6);--cobd:light-dark(#8c4558,#f3c1cb);--tile:light-dark(#f9e7e3,#382d38);--gold:#a9c4a3;--line:light-dark(#efdcd7,#4a3d49);--blue:light-dark(#dbe8f2,#2e3a48);--sage:light-dark(#e3ecdc,#2f3a30);--lilac:light-dark(#ece4f3,#352d40);--butter:light-dark(#f9f0d4,#3a3426)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -29,7 +29,7 @@ a{color:inherit}
 .wrap{max-width:1240px;margin-inline:auto}
 .lead{color:var(--soft);font-size:17px;max-width:62ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Figtree,sans-serif;text-decoration:none;border:1.5px solid var(--cob);cursor:pointer}
-.btn.fill{background:var(--cob);color:#fff}
+.btn.fill{background:var(--cob);color:light-dark(#fff,#2a2229)}
 .btn.fill:hover{background:var(--cobd)}
 .btn.line{background:transparent;color:var(--cob)}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -55,7 +55,7 @@ a{color:inherit}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="var(--cob)"/><path d="M17 5c3 5 3 7 0 12-3-5-3-7 0-12zm0 24c-3-5-3-7 0-12 3 5 3 7 0 12zM5 17c5-3 7-3 12 0-5 3-7 3-12 0zm24 0c-5 3-7 3-12 0 5-3 7-3 12 0z" fill="#fff"/><circle cx="17" cy="17" r="2.6" fill="var(--gold)"/></svg>
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="16" fill="var(--cob)"/><path d="M17 5c3 5 3 7 0 12-3-5-3-7 0-12zm0 24c-3-5-3-7 0-12 3 5 3 7 0 12zM5 17c5-3 7-3 12 0-5 3-7 3-12 0zm24 0c-5 3-7 3-12 0 5-3 7-3 12 0z" fill="#fff"/><circle cx="17" cy="17" r="2.6" fill="var(--gold)"/></svg>
       <span><b>Barraport Events</b><small data-t="rep">Representante da Believi Focus em Portugal</small></span>
     </a>
     <nav class="links" aria-label="Secções">
@@ -73,14 +73,17 @@ a{color:inherit}
 </header>
 
 <style>
-.hero{padding-top:clamp(32px,5vw,64px);padding-bottom:0}
+.hero{padding-top:clamp(32px,5vw,64px);padding-bottom:0;position:relative;isolation:isolate;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;z-index:-1;border-radius:50%}
+.hero::before{width:min(46vw,560px);aspect-ratio:1;background:var(--tile);top:-12%;right:-8%}
+.hero::after{width:min(26vw,300px);aspect-ratio:1;background:var(--blue);top:30%;left:-8%}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(24px,3vw,40px)}
 .hero h1{font-size:clamp(40px,5.6vw,68px)}
 .hero .side{display:grid;gap:18px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.scene{position:relative;aspect-ratio:21/8;min-height:260px;border-radius:6px;overflow:hidden;background:var(--cob)}
+.scene{position:relative;aspect-ratio:21/8;min-height:260px;border-radius:24px;overflow:hidden;background:var(--blue);box-shadow:0 18px 40px -24px rgba(120,80,100,.45)}
 .scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.scene .cap{position:absolute;left:clamp(26px,3vw,44px);bottom:clamp(24px,3vw,40px);color:#fff;font-size:14px;background:rgba(10,20,50,.55);padding:6px 12px;border-radius:999px}
+.scene .cap{position:absolute;left:clamp(26px,3vw,44px);bottom:clamp(24px,3vw,40px);color:#3d3442;font-size:14px;background:rgba(255,250,247,.85);padding:6px 12px;border-radius:999px}
 .sun{animation:rise 6s ease-out both}
 @keyframes rise{from{transform:translateY(40px)}to{transform:none}}
 @media(max-width:800px){.hero .top{grid-template-columns:minmax(0,1fr);align-items:start}.scene{aspect-ratio:4/3}}
@@ -100,27 +103,27 @@ a{color:inherit}
     <div class="scene">
       <svg viewBox="0 0 1260 480" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
         <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c873"/><stop offset=".55" stop-color="#f4a76a"/><stop offset="1" stop-color="#e98b6c"/></linearGradient>
-          <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9895f"/><stop offset="1" stop-color="#a86d4e"/></linearGradient>
-          <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d6a48"/><stop offset="1" stop-color="#5e5136"/></linearGradient>
-          <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4a2d"/><stop offset="1" stop-color="#2b3320"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcE8f2"/><stop offset=".55" stop-color="#f6dcdc"/><stop offset="1" stop-color="#f3cfd6"/></linearGradient>
+          <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ead3e6"/><stop offset="1" stop-color="#dcc3dc"/></linearGradient>
+          <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdcc4"/><stop offset="1" stop-color="#bccdb0"/></linearGradient>
+          <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c09f"/><stop offset="1" stop-color="#94ad8a"/></linearGradient>
           <pattern id="az" width="60" height="60" patternUnits="userSpaceOnUse">
-            <rect width="60" height="60" fill="#1f45a8"/><rect x="2" y="2" width="56" height="56" fill="#f4f6fc"/>
-            <path d="M30 8c6 10 6 14 0 22-6-8-6-12 0-22zm0 44c-6-10-6-14 0-22 6 8 6 12 0 22zM8 30c10-6 14-6 22 0-8 6-12 6-22 0zm44 0c-10 6-14 6-22 0 8-6 12-6 22 0z" fill="#1f45a8"/>
-            <path d="M2 2h10a10 10 0 0 1-10 10zM58 2v10a10 10 0 0 1-10-10zM2 58v-10a10 10 0 0 1 10 10zM58 58h-10a10 10 0 0 1 10-10z" fill="#1f45a8"/>
-            <circle cx="30" cy="30" r="4" fill="#f2b43c"/>
+            <rect width="60" height="60" fill="#c9dbe9"/><rect x="2" y="2" width="56" height="56" fill="#fdf8f4"/>
+            <path d="M30 8c6 10 6 14 0 22-6-8-6-12 0-22zm0 44c-6-10-6-14 0-22 6 8 6 12 0 22zM8 30c10-6 14-6 22 0-8 6-12 6-22 0zm44 0c-10 6-14 6-22 0 8-6 12-6 22 0z" fill="#b9cfe2"/>
+            <path d="M2 2h10a10 10 0 0 1-10 10zM58 2v10a10 10 0 0 1-10-10zM2 58v-10a10 10 0 0 1 10 10zM58 58h-10a10 10 0 0 1 10-10z" fill="#f3cfd6"/>
+            <circle cx="30" cy="30" r="4" fill="#e7a9b5"/>
           </pattern>
           <clipPath id="win"><rect x="40" y="40" width="1180" height="400" rx="4"/></clipPath>
         </defs>
         <rect width="1260" height="480" fill="url(#az)"/>
         <g clip-path="url(#win)">
           <rect x="40" y="40" width="1180" height="400" fill="url(#sky)"/>
-          <circle class="sun" cx="860" cy="250" r="78" fill="#fde7a8"/>
-          <circle class="sun" cx="860" cy="250" r="110" fill="#fde7a8" opacity=".25"/>
+          <circle class="sun" cx="860" cy="250" r="78" fill="#fff3d3"/>
+          <circle class="sun" cx="860" cy="250" r="110" fill="#fff3d3" opacity=".5"/>
           <path d="M40 300 C220 240 380 270 520 250 C700 225 860 270 1040 240 C1120 228 1180 236 1220 244 V440 H40Z" fill="url(#h1)" opacity=".8"/>
           <path d="M40 340 C200 300 360 320 520 300 C680 282 820 318 980 300 C1080 290 1160 296 1220 304 V440 H40Z" fill="url(#h2)"/>
           <g fill="#3a4428" opacity=".7"><g id="vine"><rect x="0" y="0" width="3" height="10"/><circle cx="1.5" cy="-2" r="5"/></g></g>
-          <g fill="#4a5532" opacity=".65">
+          <g fill="#8fa785" opacity=".75">
             <use href="#vine" x="120" y="330"/><use href="#vine" x="160" y="326"/><use href="#vine" x="200" y="322"/><use href="#vine" x="240" y="320"/><use href="#vine" x="280" y="318"/><use href="#vine" x="320" y="316"/><use href="#vine" x="360" y="314"/><use href="#vine" x="400" y="312"/>
             <use href="#vine" x="980" y="312"/><use href="#vine" x="1020" y="310"/><use href="#vine" x="1060" y="308"/><use href="#vine" x="1100" y="306"/><use href="#vine" x="1140" y="306"/><use href="#vine" x="1180" y="306"/>
           </g>
@@ -128,32 +131,32 @@ a{color:inherit}
           <g transform="translate(470 222)">
             <rect x="0" y="40" width="250" height="92" fill="#f6efe4"/><rect x="0" y="40" width="250" height="92" fill="#e9dccb" opacity=".0"/>
             <rect x="170" y="40" width="80" height="92" fill="#e6d8c4"/>
-            <path d="M-10 42 L125 0 L260 42Z" fill="#b8573b"/><path d="M125 0 L260 42 H190Z" fill="#9b4630"/>
-            <rect x="96" y="-22" width="58" height="62" fill="#f6efe4"/><path d="M90 -20 L125 -42 L160 -20Z" fill="#b8573b"/>
-            <rect x="112" y="-8" width="26" height="22" rx="13" fill="#1f45a8"/>
-            <path d="M100 132 V88 a25 25 0 0 1 50 0 V132Z" fill="#3c2f2a"/>
-            <g fill="#1f45a8"><rect x="22" y="66" width="26" height="34" rx="2"/><rect x="58" y="66" width="26" height="34" rx="2"/><rect x="166" y="66" width="26" height="34" rx="2"/><rect x="202" y="66" width="26" height="34" rx="2"/></g>
-            <rect x="0" y="122" width="250" height="10" fill="#1f45a8" opacity=".85"/>
+            <path d="M-10 42 L125 0 L260 42Z" fill="#e5a7a2"/><path d="M125 0 L260 42 H190Z" fill="#d6918d"/>
+            <rect x="96" y="-22" width="58" height="62" fill="#f6efe4"/><path d="M90 -20 L125 -42 L160 -20Z" fill="#e5a7a2"/>
+            <rect x="112" y="-8" width="26" height="22" rx="13" fill="#9fbad3"/>
+            <path d="M100 132 V88 a25 25 0 0 1 50 0 V132Z" fill="#8c7a8c"/>
+            <g fill="#9fbad3"><rect x="22" y="66" width="26" height="34" rx="2"/><rect x="58" y="66" width="26" height="34" rx="2"/><rect x="166" y="66" width="26" height="34" rx="2"/><rect x="202" y="66" width="26" height="34" rx="2"/></g>
+            <rect x="0" y="122" width="250" height="10" fill="#9fbad3" opacity=".85"/>
           </g>
           <path d="M40 380 C240 352 420 366 620 356 C820 346 1000 370 1220 360 V440 H40Z" fill="url(#h3)"/>
           <!-- olive tree -->
           <g transform="translate(250 270)">
-            <path d="M28 120 C30 90 24 70 34 50 M34 50 C40 64 46 70 58 72" stroke="#3b2d22" stroke-width="9" fill="none" stroke-linecap="round"/>
-            <g fill="#6e7a4c"><ellipse cx="20" cy="40" rx="46" ry="28"/><ellipse cx="62" cy="54" rx="40" ry="24"/><ellipse cx="40" cy="20" rx="38" ry="22"/></g>
-            <g fill="#8c9765" opacity=".8"><ellipse cx="30" cy="16" rx="22" ry="10"/><ellipse cx="70" cy="46" rx="18" ry="8"/></g>
+            <path d="M28 120 C30 90 24 70 34 50 M34 50 C40 64 46 70 58 72" stroke="#8b7468" stroke-width="9" fill="none" stroke-linecap="round"/>
+            <g fill="#a7bc98"><ellipse cx="20" cy="40" rx="46" ry="28"/><ellipse cx="62" cy="54" rx="40" ry="24"/><ellipse cx="40" cy="20" rx="38" ry="22"/></g>
+            <g fill="#c3d4b5" opacity=".9"><ellipse cx="30" cy="16" rx="22" ry="10"/><ellipse cx="70" cy="46" rx="18" ry="8"/></g>
           </g>
           <!-- couple -->
-          <g transform="translate(800 286)" fill="#1b1d2b">
+          <g transform="translate(800 286)" fill="#5b4b60">
             <circle cx="30" cy="10" r="10"/><path d="M22 22 h18 l6 58 h-8 l-3 52 h-6 l-2-52 h-2 l-2 52 h-6 l-2-52 h-4z"/>
             <circle cx="64" cy="14" r="9"/><path d="M58 26 c8-2 14 0 16 8 l18 98 h-64 l22-80z" fill="#fbf7f0"/><path d="M58 26 c8-2 14 0 16 8 l18 98 h-64 l22-80z" fill="#f2e6d6" opacity=".0"/>
-            <path d="M40 40 l18 -6" stroke="#1b1d2b" stroke-width="5" stroke-linecap="round"/>
-            <ellipse cx="60" cy="134" rx="56" ry="6" fill="#1b1d2b" opacity=".25"/>
+            <path d="M40 40 l18 -6" stroke="#5b4b60" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="60" cy="134" rx="56" ry="6" fill="#5b4b60" opacity=".2"/>
           </g>
           <!-- viewfinder -->
-          <g stroke="#fff" stroke-width="3" fill="none" opacity=".9">
+          <g stroke="#fff" stroke-width="3" fill="none" opacity=".95">
             <path d="M90 90 h40 M90 90 v40"/><path d="M1170 90 h-40 M1170 90 v40"/><path d="M90 390 h40 M90 390 v-40"/><path d="M1170 390 h-40 M1170 390 v-40"/>
           </g>
-          <g fill="#fff" font-family="Figtree,sans-serif" font-size="16"><circle cx="1130" cy="72" r="6" fill="#e8452c"/><text x="1144" y="78">REC</text></g>
+          <g fill="#fff" font-family="Figtree,sans-serif" font-size="16"><circle cx="1130" cy="72" r="6" fill="#e58a9a"/><text x="1144" y="78">REC</text></g>
         </g>
       </svg>
       <span class="cap" data-t="cap">Ilustração · portefólio de casamentos em breve</span>
@@ -165,7 +168,8 @@ a{color:inherit}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
 .about .txt{display:grid;gap:16px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px}
-.fact{background:var(--tile);border-radius:6px;padding:20px}
+.fact{background:var(--tile);border-radius:20px;padding:20px}
+.fact:nth-child(2){background:var(--blue)}.fact:nth-child(3){background:var(--sage)}.fact:nth-child(4){background:var(--lilac)}
 .fact b{display:block;font:600 clamp(32px,4vw,44px)/1 "Cormorant Garamond",serif;color:var(--cob);margin-bottom:6px;white-space:nowrap}
 .fact span{font-size:15px;color:var(--soft)}
 @media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
@@ -187,14 +191,14 @@ a{color:inherit}
 </section>
 
 <style>
-.svc-band{background:var(--cob);color:#fff}
-.svc-band .lead{color:#dbe4fb}
+.svc-band{background:var(--blue);color:var(--ink)}
+.svc-band .lead{color:var(--soft)}
 .svc-head{display:grid;gap:12px;margin-bottom:32px}
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
-.svc article{background:var(--cob);padding:28px 24px;display:grid;gap:10px;align-content:start}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc article{background:var(--bg);border-radius:20px;padding:28px 24px;display:grid;gap:10px;align-content:start}
 .svc svg{width:44px;height:44px}
 .svc h3{font-size:28px}
-.svc p{color:#dbe4fb;font-size:16px}
+.svc p{color:var(--soft);font-size:16px}
 @media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -205,21 +209,23 @@ a{color:inherit}
       <p class="lead" data-t="s_p">Cada proposta é feita à medida da data, do local e do número de horas. Os valores incluem fatura e IVA claros.</p>
     </div>
     <div class="svc">
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="4" y="12" width="36" height="26" rx="4"/><path d="M15 12l3-5h8l3 5"/><circle cx="22" cy="25" r="7"/></svg><h3 data-t="s1h">Fotografia de casamento</h3><p data-t="s1p">Dos preparativos ao corte do bolo. Reportagem espontânea, retratos e fotos de família, com galeria online.</p></article>
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="4" y="12" width="26" height="22" rx="3"/><path d="M30 19l10-6v18l-10-6"/></svg><h3 data-t="s2h">Filme de casamento</h3><p data-t="s2p">Filme cinematográfico do dia, com teaser curto para redes sociais. O diferencial da Believi.</p></article>
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><path d="M22 37s-14-8-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10-14 18-14 18z"/></svg><h3 data-t="s3h">Sessões fotográficas</h3><p data-t="s3p">Pré-casamento, família ou casal, em vários temas, em Lisboa, Sintra, Cascais, Porto ou Douro.</p></article>
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><circle cx="22" cy="22" r="17"/><path d="M5 22h34M22 5c6 6 6 28 0 34M22 5c-6 6-6 28 0 34"/></svg><h3 data-t="s4h">Casamentos de destino</h3><p data-t="s4p">Para casais do Brasil, do Reino Unido, da Irlanda, de Espanha e dos EUA que escolhem casar em Portugal.</p></article>
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><circle cx="10" cy="10" r="5"/><circle cx="34" cy="10" r="5"/><circle cx="10" cy="34" r="5"/><circle cx="34" cy="34" r="5"/><rect x="16" y="17" width="12" height="10" rx="2"/><path d="M14 14l3 3M30 14l-3 3M14 30l3-3M30 30l-3-3"/></svg><h3 data-t="s5h">Drone e extras</h3><p data-t="s5p">Imagens aéreas da quinta, segundo fotógrafo, horas extra e álbuns impressos.</p></article>
-      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="6" y="6" width="32" height="32" rx="3"/><path d="M6 30l10-10 8 8 5-5 9 9"/><circle cx="29" cy="15" r="3"/></svg><h3 data-t="s6h">Entrega sem complicações</h3><p data-t="s6p">Edição feita pela equipa da Believi, com galeria online, filme e álbum entregues sem nova viagem.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><rect x="4" y="12" width="36" height="26" rx="4"/><path d="M15 12l3-5h8l3 5"/><circle cx="22" cy="25" r="7"/></svg><h3 data-t="s1h">Fotografia de casamento</h3><p data-t="s1p">Dos preparativos ao corte do bolo. Reportagem espontânea, retratos e fotos de família, com galeria online.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><rect x="4" y="12" width="26" height="22" rx="3"/><path d="M30 19l10-6v18l-10-6"/></svg><h3 data-t="s2h">Filme de casamento</h3><p data-t="s2p">Filme cinematográfico do dia, com teaser curto para redes sociais. O diferencial da Believi.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><path d="M22 37s-14-8-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10-14 18-14 18z"/></svg><h3 data-t="s3h">Sessões fotográficas</h3><p data-t="s3p">Pré-casamento, família ou casal, em vários temas, em Lisboa, Sintra, Cascais, Porto ou Douro.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><circle cx="22" cy="22" r="17"/><path d="M5 22h34M22 5c6 6 6 28 0 34M22 5c-6 6-6 28 0 34"/></svg><h3 data-t="s4h">Casamentos de destino</h3><p data-t="s4p">Para casais do Brasil, do Reino Unido, da Irlanda, de Espanha e dos EUA que escolhem casar em Portugal.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><circle cx="10" cy="10" r="5"/><circle cx="34" cy="10" r="5"/><circle cx="10" cy="34" r="5"/><circle cx="34" cy="34" r="5"/><rect x="16" y="17" width="12" height="10" rx="2"/><path d="M14 14l3 3M30 14l-3 3M14 30l3-3M30 30l-3-3"/></svg><h3 data-t="s5h">Drone e extras</h3><p data-t="s5p">Imagens aéreas da quinta, segundo fotógrafo, horas extra e álbuns impressos.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#c97d8e" stroke-width="2.4"><rect x="6" y="6" width="32" height="32" rx="3"/><path d="M6 30l10-10 8 8 5-5 9 9"/><circle cx="29" cy="15" r="3"/></svg><h3 data-t="s6h">Entrega sem complicações</h3><p data-t="s6p">Edição feita pela equipa da Believi, com galeria online, filme e álbum entregues sem nova viagem.</p></article>
     </div>
   </div>
 </section>
 
 <style>
 .seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
-.season{border:1.5px solid var(--line);border-radius:6px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
-.season .tiles{height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Crect width='28' height='28' fill='%231f45a8'/%3E%3Cpath d='M14 3c3 5 3 7 0 11-3-4-3-6 0-11zm0 22c-3-5-3-7 0-11 3 4 3 6 0 11zM3 14c5-3 7-3 11 0-4 3-6 3-11 0zm22 0c-5 3-7 3-11 0 4-3 6-3 11 0z' fill='%23ffffff' opacity='.85'/%3E%3C/svg%3E")}
-.season.s2 .tiles{background-color:#f2b43c}
+.season{border:1.5px solid var(--line);border-radius:20px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.season .tiles{height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M14 3c3 5 3 7 0 11-3-4-3-6 0-11zm0 22c-3-5-3-7 0-11 3 4 3 6 0 11zM3 14c5-3 7-3 11 0-4 3-6 3-11 0zm22 0c-5 3-7 3-11 0 4-3 6-3 11 0z' fill='%23ffffff' opacity='.9'/%3E%3C/svg%3E")}
+.season .tiles{background-color:#f3d3d8}
+.season.s2 .tiles{background-color:#cfdfc6}
+.season.s3 .tiles{background-color:#c9dbe9}
 .season .body{padding:22px;display:grid;gap:8px;align-content:start}
 .season .when{font:600 30px/1.1 "Cormorant Garamond",serif;color:var(--cob)}
 .season h3{font:600 17px Figtree,sans-serif}
@@ -234,23 +240,23 @@ a{color:inherit}
     <div class="seasons">
       <div class="season"><div class="tiles"></div><div class="body"><span class="when" data-t="w1d">24 a 31 de março</span><h3 data-t="w1h">Páscoa</h3><p data-t="w1p">Sessões de família, de casal e pré-casamento para quem casa no verão.</p></div></div>
       <div class="season s2"><div class="tiles"></div><div class="body"><span class="when" data-t="w2d">27 de maio a 27 de junho</span><h3 data-t="w2h">Primavera e Santos Populares</h3><p data-t="w2p">Época alta de casamentos, com sábados livres a 29 de maio e 5, 12, 19 e 26 de junho. Sessões nas pontes do Corpo de Deus, do 10 de Junho e do São João.</p></div></div>
-      <div class="season"><div class="tiles"></div><div class="body"><span class="when" data-t="w3d">1 de outubro a 1 de novembro</span><h3 data-t="w3h">Outono</h3><p data-t="w3p">Casamentos de outono, sessões nas vindimas do Douro e sessões de família para o Natal.</p></div></div>
+      <div class="season s3"><div class="tiles"></div><div class="body"><span class="when" data-t="w3d">1 de outubro a 1 de novembro</span><h3 data-t="w3h">Outono</h3><p data-t="w3p">Casamentos de outono, sessões nas vindimas do Douro e sessões de família para o Natal.</p></div></div>
     </div>
     <p class="note" data-t="t_n">Fora destas datas, avaliamos cada pedido; a deslocação da equipa é orçamentada à parte.</p>
   </div>
 </section>
 
 <style>
-.how{background:var(--tile)}
+.how{background:var(--sage)}
 .steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
 .steps li{counter-increment:s;display:grid;gap:8px;align-content:start;position:relative;padding-top:56px}
-.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--cob);color:#fff;display:grid;place-items:center;font:600 22px "Cormorant Garamond",serif}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--bg);color:var(--cob);border:1.5px solid var(--cob);display:grid;place-items:center;font:600 22px "Cormorant Garamond",serif}
 .steps li::after{content:"";position:absolute;top:22px;left:52px;right:-8px;height:2px;background:var(--line)}
 .steps li:last-child::after{display:none}
 .steps b{font-size:17px}
 .steps span{color:var(--soft);font-size:15px}
 .who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
-.who div{background:var(--bg);border-radius:6px;padding:22px;display:grid;gap:6px}
+.who div{background:var(--bg);border-radius:20px;padding:22px;display:grid;gap:6px}
 .who b{font:600 24px "Cormorant Garamond",serif;color:var(--cob)}
 .who span{color:var(--soft);font-size:15px}
 @media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 0 60px;min-height:44px}.steps li::after{display:none}.who{grid-template-columns:minmax(0,1fr)}}
@@ -280,10 +286,10 @@ a{color:inherit}
 .direct a{font-weight:600;font-size:18px;text-decoration:none;color:var(--cob)}
 .who-c b{font:600 26px "Cormorant Garamond",serif}
 .who-c span{color:var(--soft);font-size:15px}
-.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--tile);padding:24px;border-radius:6px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--lilac);padding:24px;border-radius:24px}
 .form label{display:grid;gap:6px;font-weight:500;font-size:15px}
 .form .full{grid-column:1/-1}
-.form input,.form select,.form textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:6px;padding:12px;min-height:48px;width:100%}
+.form input,.form select,.form textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px;min-height:48px;width:100%}
 .form textarea{min-height:110px;resize:vertical}
 .form .btn{justify-self:start}
 .form small{color:var(--soft);font-size:13px}
@@ -320,9 +326,9 @@ a{color:inherit}
 </section>
 
 <style>
-.foot{background:var(--cob);color:#fff;padding:28px max(5vw,16px)}
+.foot{background:var(--tile);color:var(--ink);padding:28px max(5vw,16px)}
 .foot .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;font-size:15px}
-.foot span{color:#dbe4fb}
+.foot span{color:var(--soft)}
 </style>
 <footer class="foot">
   <div class="wrap">
