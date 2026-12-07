@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barraport Events</title>
+<meta name="claude:search" content="Website da Barraport Events, representante em Portugal da Believi Focus, estúdio de fotografia e filme de casamento. Mostra serviços, temporadas de 2027, como funciona a reserva e um formulário de contacto por WhatsApp. Visual azul azulejo com ilustração de uma quinta ao pôr do sol, em português, inglês e espanhol.">
+<meta name="description" content="Barraport Events: representante exclusivo da Believi Focus em Portugal. Fotografia e filme de casamento, sessões pré-casamento, família e casal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and elegant
+   IDEA a Portuguese azulejo panel framing a wedding photograph
+   PICTURE illustrated quinta at golden hour inside a tiled frame, with viewfinder marks
+   COLOUR white / deep night, cobalt azulejo, warm sun gold accent
+   TYPE Cormorant Garamond + Figtree
+   LAYOUT laptop: title band across top, scene full width beneath; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1530);--ink:light-dark(#14203f,#eef2fb);--soft:light-dark(#4a5677,#b7c2dd);--cob:light-dark(#1f45a8,#7d9cf0);--cobd:light-dark(#173582,#5b7fe0);--tile:light-dark(#eef2fb,#13204a);--gold:#f2b43c;--line:light-dark(#d9e0f0,#25346a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--soft);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Figtree,sans-serif;text-decoration:none;border:1.5px solid var(--cob);cursor:pointer}
+.btn.fill{background:var(--cob);color:#fff}
+.btn.fill:hover{background:var(--cobd)}
+.btn.line{background:transparent;color:var(--cob)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand b{font:600 24px "Cormorant Garamond",serif;letter-spacing:.01em}
+.brand small{display:block;font-size:13px;color:var(--soft);line-height:1.2}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+.links a:hover{color:var(--cob)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--ink);font:600 14px Figtree,sans-serif;min-width:44px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--cob);color:#fff}
+@media(max-width:760px){.links{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="var(--cob)"/><path d="M17 5c3 5 3 7 0 12-3-5-3-7 0-12zm0 24c-3-5-3-7 0-12 3 5 3 7 0 12zM5 17c5-3 7-3 12 0-5 3-7 3-12 0zm24 0c-5 3-7 3-12 0 5-3 7-3 12 0z" fill="#fff"/><circle cx="17" cy="17" r="2.6" fill="var(--gold)"/></svg>
+      <span><b>Barraport Events</b><small data-t="rep">Representante da Believi Focus em Portugal</small></span>
+    </a>
+    <nav class="links" aria-label="Secções">
+      <a href="#sobre" data-t="n1">Sobre</a>
+      <a href="#servicos" data-t="n2">Serviços</a>
+      <a href="#temporadas" data-t="n3">Temporadas 2027</a>
+      <a href="#contacto" data-t="n4">Contacto</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-l="pt" aria-pressed="true">PT</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+      <button type="button" data-l="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{padding-top:clamp(32px,5vw,64px);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(24px,3vw,40px)}
+.hero h1{font-size:clamp(40px,5.6vw,68px)}
+.hero .side{display:grid;gap:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.scene{position:relative;aspect-ratio:21/8;min-height:260px;border-radius:6px;overflow:hidden;background:var(--cob)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scene .cap{position:absolute;left:clamp(26px,3vw,44px);bottom:clamp(24px,3vw,40px);color:#fff;font-size:14px;background:rgba(10,20,50,.55);padding:6px 12px;border-radius:999px}
+.sun{animation:rise 6s ease-out both}
+@keyframes rise{from{transform:translateY(40px)}to{transform:none}}
+@media(max-width:800px){.hero .top{grid-template-columns:minmax(0,1fr);align-items:start}.scene{aspect-ratio:4/3}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <h1 data-t="h1">Fotografia e filme de casamento com olhar brasileiro, em Portugal</h1>
+      <div class="side">
+        <p class="lead" data-t="hl">A Barraport Events representa em exclusivo a Believi Focus, estúdio de São Paulo com 15 anos de reportagem de casamentos em foto e vídeo. Tratamos de tudo cá: orçamento, contrato, fatura e agenda.</p>
+        <div class="cta">
+          <a class="btn fill" href="#contacto" data-t="c1">Pedir orçamento</a>
+          <a class="btn line" href="#temporadas" data-t="c2">Ver datas de 2027</a>
+        </div>
+      </div>
+    </div>
+    <div class="scene">
+      <svg viewBox="0 0 1260 480" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c873"/><stop offset=".55" stop-color="#f4a76a"/><stop offset="1" stop-color="#e98b6c"/></linearGradient>
+          <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9895f"/><stop offset="1" stop-color="#a86d4e"/></linearGradient>
+          <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d6a48"/><stop offset="1" stop-color="#5e5136"/></linearGradient>
+          <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f4a2d"/><stop offset="1" stop-color="#2b3320"/></linearGradient>
+          <pattern id="az" width="60" height="60" patternUnits="userSpaceOnUse">
+            <rect width="60" height="60" fill="#1f45a8"/><rect x="2" y="2" width="56" height="56" fill="#f4f6fc"/>
+            <path d="M30 8c6 10 6 14 0 22-6-8-6-12 0-22zm0 44c-6-10-6-14 0-22 6 8 6 12 0 22zM8 30c10-6 14-6 22 0-8 6-12 6-22 0zm44 0c-10 6-14 6-22 0 8-6 12-6 22 0z" fill="#1f45a8"/>
+            <path d="M2 2h10a10 10 0 0 1-10 10zM58 2v10a10 10 0 0 1-10-10zM2 58v-10a10 10 0 0 1 10 10zM58 58h-10a10 10 0 0 1 10-10z" fill="#1f45a8"/>
+            <circle cx="30" cy="30" r="4" fill="#f2b43c"/>
+          </pattern>
+          <clipPath id="win"><rect x="40" y="40" width="1180" height="400" rx="4"/></clipPath>
+        </defs>
+        <rect width="1260" height="480" fill="url(#az)"/>
+        <g clip-path="url(#win)">
+          <rect x="40" y="40" width="1180" height="400" fill="url(#sky)"/>
+          <circle class="sun" cx="860" cy="250" r="78" fill="#fde7a8"/>
+          <circle class="sun" cx="860" cy="250" r="110" fill="#fde7a8" opacity=".25"/>
+          <path d="M40 300 C220 240 380 270 520 250 C700 225 860 270 1040 240 C1120 228 1180 236 1220 244 V440 H40Z" fill="url(#h1)" opacity=".8"/>
+          <path d="M40 340 C200 300 360 320 520 300 C680 282 820 318 980 300 C1080 290 1160 296 1220 304 V440 H40Z" fill="url(#h2)"/>
+          <g fill="#3a4428" opacity=".7"><g id="vine"><rect x="0" y="0" width="3" height="10"/><circle cx="1.5" cy="-2" r="5"/></g></g>
+          <g fill="#4a5532" opacity=".65">
+            <use href="#vine" x="120" y="330"/><use href="#vine" x="160" y="326"/><use href="#vine" x="200" y="322"/><use href="#vine" x="240" y="320"/><use href="#vine" x="280" y="318"/><use href="#vine" x="320" y="316"/><use href="#vine" x="360" y="314"/><use href="#vine" x="400" y="312"/>
+            <use href="#vine" x="980" y="312"/><use href="#vine" x="1020" y="310"/><use href="#vine" x="1060" y="308"/><use href="#vine" x="1100" y="306"/><use href="#vine" x="1140" y="306"/><use href="#vine" x="1180" y="306"/>
+          </g>
+          <!-- quinta -->
+          <g transform="translate(470 222)">
+            <rect x="0" y="40" width="250" height="92" fill="#f6efe4"/><rect x="0" y="40" width="250" height="92" fill="#e9dccb" opacity=".0"/>
+            <rect x="170" y="40" width="80" height="92" fill="#e6d8c4"/>
+            <path d="M-10 42 L125 0 L260 42Z" fill="#b8573b"/><path d="M125 0 L260 42 H190Z" fill="#9b4630"/>
+            <rect x="96" y="-22" width="58" height="62" fill="#f6efe4"/><path d="M90 -20 L125 -42 L160 -20Z" fill="#b8573b"/>
+            <rect x="112" y="-8" width="26" height="22" rx="13" fill="#1f45a8"/>
+            <path d="M100 132 V88 a25 25 0 0 1 50 0 V132Z" fill="#3c2f2a"/>
+            <g fill="#1f45a8"><rect x="22" y="66" width="26" height="34" rx="2"/><rect x="58" y="66" width="26" height="34" rx="2"/><rect x="166" y="66" width="26" height="34" rx="2"/><rect x="202" y="66" width="26" height="34" rx="2"/></g>
+            <rect x="0" y="122" width="250" height="10" fill="#1f45a8" opacity=".85"/>
+          </g>
+          <path d="M40 380 C240 352 420 366 620 356 C820 346 1000 370 1220 360 V440 H40Z" fill="url(#h3)"/>
+          <!-- olive tree -->
+          <g transform="translate(250 270)">
+            <path d="M28 120 C30 90 24 70 34 50 M34 50 C40 64 46 70 58 72" stroke="#3b2d22" stroke-width="9" fill="none" stroke-linecap="round"/>
+            <g fill="#6e7a4c"><ellipse cx="20" cy="40" rx="46" ry="28"/><ellipse cx="62" cy="54" rx="40" ry="24"/><ellipse cx="40" cy="20" rx="38" ry="22"/></g>
+            <g fill="#8c9765" opacity=".8"><ellipse cx="30" cy="16" rx="22" ry="10"/><ellipse cx="70" cy="46" rx="18" ry="8"/></g>
+          </g>
+          <!-- couple -->
+          <g transform="translate(800 286)" fill="#1b1d2b">
+            <circle cx="30" cy="10" r="10"/><path d="M22 22 h18 l6 58 h-8 l-3 52 h-6 l-2-52 h-2 l-2 52 h-6 l-2-52 h-4z"/>
+            <circle cx="64" cy="14" r="9"/><path d="M58 26 c8-2 14 0 16 8 l18 98 h-64 l22-80z" fill="#fbf7f0"/><path d="M58 26 c8-2 14 0 16 8 l18 98 h-64 l22-80z" fill="#f2e6d6" opacity=".0"/>
+            <path d="M40 40 l18 -6" stroke="#1b1d2b" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="60" cy="134" rx="56" ry="6" fill="#1b1d2b" opacity=".25"/>
+          </g>
+          <!-- viewfinder -->
+          <g stroke="#fff" stroke-width="3" fill="none" opacity=".9">
+            <path d="M90 90 h40 M90 90 v40"/><path d="M1170 90 h-40 M1170 90 v40"/><path d="M90 390 h40 M90 390 v-40"/><path d="M1170 390 h-40 M1170 390 v-40"/>
+          </g>
+          <g fill="#fff" font-family="Figtree,sans-serif" font-size="16"><circle cx="1130" cy="72" r="6" fill="#e8452c"/><text x="1144" y="78">REC</text></g>
+        </g>
+      </svg>
+      <span class="cap" data-t="cap">Ilustração · portefólio de casamentos em breve</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about .txt{display:grid;gap:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px}
+.fact{background:var(--tile);border-radius:6px;padding:20px}
+.fact b{display:block;font:600 clamp(32px,4vw,44px)/1 "Cormorant Garamond",serif;color:var(--cob);margin-bottom:6px;white-space:nowrap}
+.fact span{font-size:15px;color:var(--soft)}
+@media(max-width:800px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sobre">
+  <div class="wrap about">
+    <div class="txt">
+      <h2 data-t="a_h">Um estúdio de São Paulo, com uma equipa em Portugal</h2>
+      <p class="lead" data-t="a_p1">A Believi Focus faz reportagem de casamentos há 15 anos: fotografia de emoção real, fotorreportagem e filme cinematográfico, na mesma equipa.</p>
+      <p class="lead" data-t="a_p2">A Barraport Events é a representante exclusiva da Believi Focus em Portugal. Fazemos o atendimento em português, inglês e espanhol, emitimos fatura portuguesa e acompanhamos cada casal do primeiro contacto à entrega.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>15</b><span data-t="f1">anos de reportagem em foto e vídeo</span></div>
+      <div class="fact"><b data-t="f2b">Foto + filme</b><span data-t="f2">na mesma equipa, num só contrato</span></div>
+      <div class="fact"><b>PT · EN · ES</b><span data-t="f3">atendimento nas três línguas</span></div>
+      <div class="fact"><b data-t="f4b">3 viagens</b><span data-t="f4">da equipa a Portugal em 2027</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc-band{background:var(--cob);color:#fff}
+.svc-band .lead{color:#dbe4fb}
+.svc-head{display:grid;gap:12px;margin-bottom:32px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
+.svc article{background:var(--cob);padding:28px 24px;display:grid;gap:10px;align-content:start}
+.svc svg{width:44px;height:44px}
+.svc h3{font-size:28px}
+.svc p{color:#dbe4fb;font-size:16px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc-band" id="servicos">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 data-t="s_h">O que fazemos</h2>
+      <p class="lead" data-t="s_p">Cada proposta é feita à medida da data, do local e do número de horas. Os valores incluem fatura e IVA claros.</p>
+    </div>
+    <div class="svc">
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="4" y="12" width="36" height="26" rx="4"/><path d="M15 12l3-5h8l3 5"/><circle cx="22" cy="25" r="7"/></svg><h3 data-t="s1h">Fotografia de casamento</h3><p data-t="s1p">Dos preparativos ao corte do bolo. Reportagem espontânea, retratos e fotos de família, com galeria online.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="4" y="12" width="26" height="22" rx="3"/><path d="M30 19l10-6v18l-10-6"/></svg><h3 data-t="s2h">Filme de casamento</h3><p data-t="s2p">Filme cinematográfico do dia, com teaser curto para redes sociais. O diferencial da Believi.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><path d="M22 37s-14-8-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 10-14 18-14 18z"/></svg><h3 data-t="s3h">Sessões fotográficas</h3><p data-t="s3p">Pré-casamento, família ou casal, em vários temas, em Lisboa, Sintra, Cascais, Porto ou Douro.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><circle cx="22" cy="22" r="17"/><path d="M5 22h34M22 5c6 6 6 28 0 34M22 5c-6 6-6 28 0 34"/></svg><h3 data-t="s4h">Casamentos de destino</h3><p data-t="s4p">Para casais do Brasil, do Reino Unido, da Irlanda, de Espanha e dos EUA que escolhem casar em Portugal.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><circle cx="10" cy="10" r="5"/><circle cx="34" cy="10" r="5"/><circle cx="10" cy="34" r="5"/><circle cx="34" cy="34" r="5"/><rect x="16" y="17" width="12" height="10" rx="2"/><path d="M14 14l3 3M30 14l-3 3M14 30l3-3M30 30l-3-3"/></svg><h3 data-t="s5h">Drone e extras</h3><p data-t="s5p">Imagens aéreas da quinta, segundo fotógrafo, horas extra e álbuns impressos.</p></article>
+      <article><svg viewBox="0 0 44 44" fill="none" stroke="#f2b43c" stroke-width="2.4"><rect x="6" y="6" width="32" height="32" rx="3"/><path d="M6 30l10-10 8 8 5-5 9 9"/><circle cx="29" cy="15" r="3"/></svg><h3 data-t="s6h">Entrega sem complicações</h3><p data-t="s6p">Edição feita pela equipa da Believi, com galeria online, filme e álbum entregues sem nova viagem.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.season{border:1.5px solid var(--line);border-radius:6px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.season .tiles{height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Crect width='28' height='28' fill='%231f45a8'/%3E%3Cpath d='M14 3c3 5 3 7 0 11-3-4-3-6 0-11zm0 22c-3-5-3-7 0-11 3 4 3 6 0 11zM3 14c5-3 7-3 11 0-4 3-6 3-11 0zm22 0c-5 3-7 3-11 0 4-3 6-3 11 0z' fill='%23ffffff' opacity='.85'/%3E%3C/svg%3E")}
+.season.s2 .tiles{background-color:#f2b43c}
+.season .body{padding:22px;display:grid;gap:8px;align-content:start}
+.season .when{font:600 30px/1.1 "Cormorant Garamond",serif;color:var(--cob)}
+.season h3{font:600 17px Figtree,sans-serif}
+.season p{color:var(--soft);font-size:15px}
+.note{margin-top:20px;color:var(--soft);font-size:15px}
+@media(max-width:860px){.seasons{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="temporadas">
+  <div class="wrap">
+    <h2 data-t="t_h">Temporadas da equipa em Portugal, 2027</h2>
+    <p class="lead" style="margin-top:12px" data-t="t_p">A equipa da Believi vem do Brasil em janelas fixas, com a agenda fechada antes da viagem. As sessões em dias úteis têm preço mais baixo do que aos fins de semana e feriados.</p>
+    <div class="seasons">
+      <div class="season"><div class="tiles"></div><div class="body"><span class="when" data-t="w1d">24 a 31 de março</span><h3 data-t="w1h">Páscoa</h3><p data-t="w1p">Sessões de família, de casal e pré-casamento para quem casa no verão.</p></div></div>
+      <div class="season s2"><div class="tiles"></div><div class="body"><span class="when" data-t="w2d">27 de maio a 27 de junho</span><h3 data-t="w2h">Primavera e Santos Populares</h3><p data-t="w2p">Época alta de casamentos, com sábados livres a 29 de maio e 5, 12, 19 e 26 de junho. Sessões nas pontes do Corpo de Deus, do 10 de Junho e do São João.</p></div></div>
+      <div class="season"><div class="tiles"></div><div class="body"><span class="when" data-t="w3d">1 de outubro a 1 de novembro</span><h3 data-t="w3h">Outono</h3><p data-t="w3p">Casamentos de outono, sessões nas vindimas do Douro e sessões de família para o Natal.</p></div></div>
+    </div>
+    <p class="note" data-t="t_n">Fora destas datas, avaliamos cada pedido; a deslocação da equipa é orçamentada à parte.</p>
+  </div>
+</section>
+
+<style>
+.how{background:var(--tile)}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;gap:8px;align-content:start;position:relative;padding-top:56px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--cob);color:#fff;display:grid;place-items:center;font:600 22px "Cormorant Garamond",serif}
+.steps li::after{content:"";position:absolute;top:22px;left:52px;right:-8px;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{font-size:17px}
+.steps span{color:var(--soft);font-size:15px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.who div{background:var(--bg);border-radius:6px;padding:22px;display:grid;gap:6px}
+.who b{font:600 24px "Cormorant Garamond",serif;color:var(--cob)}
+.who span{color:var(--soft);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 0 60px;min-height:44px}.steps li::after{display:none}.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="como">
+  <div class="wrap">
+    <h2 data-t="h_h">Como funciona</h2>
+    <ol class="steps">
+      <li><b data-t="p1h">Contacto</b><span data-t="p1p">Diga-nos a data, o local e o que procura.</span></li>
+      <li><b data-t="p2h">Proposta</b><span data-t="p2p">Enviamos uma proposta à medida e marcamos uma conversa por vídeo.</span></li>
+      <li><b data-t="p3h">Reserva</b><span data-t="p3p">A data fica garantida com contrato e sinal, com fatura portuguesa.</span></li>
+      <li><b data-t="p4h">O dia</b><span data-t="p4p">A equipa da Believi fotografa e filma o seu casamento ou sessão.</span></li>
+      <li><b data-t="p5h">Entrega</b><span data-t="p5p">Recebe a galeria online, o filme e o álbum.</span></li>
+    </ol>
+    <div class="who">
+      <div><b data-t="u1h">Casais em Portugal</b><span data-t="u1p">Portugueses e brasileiros que vivem cá e querem foto e filme na mesma equipa.</span></div>
+      <div><b data-t="u2h">Casais do Brasil</b><span data-t="u2p">Quem sonha casar numa quinta portuguesa, com uma equipa que já conhece de São Paulo.</span></div>
+      <div><b data-t="u3h">Casais estrangeiros</b><span data-t="u3p">Casamentos de destino, com atendimento em inglês e espanhol.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.contact .txt{display:grid;gap:16px}
+.direct{display:grid;gap:10px;margin-top:8px}
+.direct a{font-weight:600;font-size:18px;text-decoration:none;color:var(--cob)}
+.who-c b{font:600 26px "Cormorant Garamond",serif}
+.who-c span{color:var(--soft);font-size:15px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--tile);padding:24px;border-radius:6px}
+.form label{display:grid;gap:6px;font-weight:500;font-size:15px}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:6px;padding:12px;min-height:48px;width:100%}
+.form textarea{min-height:110px;resize:vertical}
+.form .btn{justify-self:start}
+.form small{color:var(--soft);font-size:13px}
+@media(max-width:800px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contacto">
+  <div class="wrap contact">
+    <div class="txt">
+      <h2 data-t="k_h">Vamos falar do seu dia</h2>
+      <p class="lead" data-t="k_p">Respondemos em português, inglês ou espanhol. Quanto mais cedo reservar, mais datas temos livres nas temporadas de 2027.</p>
+      <div class="direct">
+        <p class="who-c"><b>Denis Wilson</b><br><span data-t="k_who">Barraport Events, representante em Portugal</span></p>
+        <a href="https://wa.me/351969803764">WhatsApp Portugal: +351 969 803 764</a>
+        <a href="tel:+351969803764" data-t="k_tel">Telemóvel: +351 969 803 764</a>
+      </div>
+    </div>
+    <form class="form" id="f" novalidate>
+      <label><span data-t="l1">Nome</span><input id="f-name" autocomplete="name"></label>
+      <label><span data-t="l2">Data prevista</span><input id="f-date" type="date"></label>
+      <label><span data-t="l3">Serviço</span>
+        <select id="f-svc">
+          <option data-t="o1">Casamento: foto e filme</option>
+          <option data-t="o2">Casamento: só foto</option>
+          <option data-t="o3">Sessão fotográfica</option>
+          <option data-t="o4">Casamento de destino</option>
+        </select></label>
+      <label><span data-t="l4">Local</span><input id="f-place" data-tp="ph1" placeholder="Ex.: quinta em Sintra"></label>
+      <label class="full"><span data-t="l5">Mensagem</span><textarea id="f-msg"></textarea></label>
+      <a class="btn fill full" id="f-send" href="https://wa.me/351969803764" target="_blank" rel="noopener" data-t="send">Enviar pelo WhatsApp</a>
+      <small class="full" data-t="fs">Abre o WhatsApp com a sua mensagem pronta a enviar.</small>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--cob);color:#fff;padding:28px max(5vw,16px)}
+.foot .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;font-size:15px}
+.foot span{color:#dbe4fb}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <b>Barraport Events</b>
+    <span data-t="ft">Representante exclusivo da Believi Focus em Portugal · Vieira de Leiria, Portugal</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<script>
+{
+const T={
+en:{rep:"Believi Focus representative in Portugal",n1:"About",n2:"Services",n3:"2027 seasons",n4:"Contact",
+h1:"Wedding photography and film with a Brazilian eye, in Portugal",
+hl:"Barraport Events is the exclusive representative of Believi Focus, a São Paulo studio with 15 years of wedding reportage in photo and video. We handle everything here: quotes, contract, invoice and scheduling.",
+c1:"Request a quote",c2:"See 2027 dates",cap:"Illustration · wedding portfolio coming soon",
+a_h:"A São Paulo studio, with a team in Portugal",
+a_p1:"Believi Focus has covered weddings for 15 years: photography of real emotion, photojournalism and cinematic film, by one team.",
+a_p2:"Barraport Events is the exclusive representative of Believi Focus in Portugal. We speak Portuguese, English and Spanish, issue Portuguese invoices and look after each couple from first contact to delivery.",
+f1:"years of photo and video reportage",f2b:"Photo + film",f2:"one team, one contract",f3:"service in three languages",f4b:"3 trips",f4:"by the team to Portugal in 2027",
+s_h:"What we do",s_p:"Every proposal is tailored to the date, venue and hours. Prices come with a clear invoice and VAT.",
+s1h:"Wedding photography",s1p:"From getting ready to the cake. Candid reportage, portraits and family photos, with an online gallery.",
+s2h:"Wedding film",s2p:"A cinematic film of the day, with a short teaser for social media. Believi's signature.",
+s3h:"Photo sessions",s3p:"Engagement, family or couple sessions, in many themes, in Lisbon, Sintra, Cascais, Porto or the Douro.",
+s4h:"Destination weddings",s4p:"For couples from Brazil, the UK, Ireland, Spain and the US who choose to marry in Portugal.",
+s5h:"Drone and extras",s5p:"Aerial images of the venue, second photographer, extra hours and printed albums.",
+s6h:"Easy delivery",s6p:"Edited by the Believi team, with gallery, film and album delivered without another trip.",
+t_h:"The team's seasons in Portugal, 2027",t_p:"The Believi team travels from Brazil in fixed windows, with the schedule booked before the trip. Weekday sessions cost less than weekends and public holidays.",
+w1d:"24 to 31 March",w1h:"Easter",w1p:"Family, couple and engagement sessions for summer weddings.",
+w2d:"27 May to 27 June",w2h:"Spring and Popular Saints",w2p:"Peak wedding season, with Saturdays on 29 May and 5, 12, 19 and 26 June. Sessions over the Corpus Christi, 10 June and São João long weekends.",
+w3d:"1 October to 1 November",w3h:"Autumn",w3p:"Autumn weddings, Douro harvest sessions and family sessions for Christmas.",
+t_n:"Outside these dates we look at each request; the team's travel is quoted separately.",
+h_h:"How it works",p1h:"Contact",p1p:"Tell us the date, venue and what you have in mind.",p2h:"Proposal",p2p:"We send a tailored proposal and book a video call.",p3h:"Booking",p3p:"Your date is secured with a contract and deposit, with a Portuguese invoice.",p4h:"The day",p4p:"The Believi team photographs and films your wedding or session.",p5h:"Delivery",p5p:"You receive the online gallery, the film and the album.",
+u1h:"Couples in Portugal",u1p:"Portuguese and Brazilian couples living here who want photo and film by one team.",u2h:"Couples from Brazil",u2p:"Those dreaming of a Portuguese quinta, with a team they know from São Paulo.",u3h:"International couples",u3p:"Destination weddings, with service in English and Spanish.",
+k_h:"Let's talk about your day",k_p:"We reply in Portuguese, English or Spanish. The earlier you book, the more dates are free in the 2027 seasons.",k_tel:"Phone: +351 969 803 764",k_who:"Barraport Events, representative in Portugal",
+l1:"Name",l2:"Expected date",l3:"Service",l4:"Venue",l5:"Message",o1:"Wedding: photo and film",o2:"Wedding: photo only",o3:"Photo session",o4:"Destination wedding",ph1:"E.g. a quinta in Sintra",
+send:"Send via WhatsApp",fs:"Opens WhatsApp with your message ready to send.",ft:"Exclusive representative of Believi Focus in Portugal · Vieira de Leiria, Portugal"},
+es:{rep:"Representante de Believi Focus en Portugal",n1:"Quiénes somos",n2:"Servicios",n3:"Temporadas 2027",n4:"Contacto",
+h1:"Fotografía y vídeo de boda con mirada brasileña, en Portugal",
+hl:"Barraport Events representa en exclusiva a Believi Focus, estudio de São Paulo con 15 años de reportajes de boda en foto y vídeo. Nos encargamos de todo aquí: presupuesto, contrato, factura y agenda.",
+c1:"Pedir presupuesto",c2:"Ver fechas de 2027",cap:"Ilustración · portafolio de bodas próximamente",
+a_h:"Un estudio de São Paulo, con un equipo en Portugal",
+a_p1:"Believi Focus hace reportajes de boda desde hace 15 años: fotografía de emoción real, fotoperiodismo y vídeo cinematográfico, en un mismo equipo.",
+a_p2:"Barraport Events es el representante exclusivo de Believi Focus en Portugal. Atendemos en portugués, inglés y español, emitimos factura portuguesa y acompañamos a cada pareja del primer contacto a la entrega.",
+f1:"años de reportaje en foto y vídeo",f2b:"Foto + vídeo",f2:"un equipo, un contrato",f3:"atención en tres idiomas",f4b:"3 viajes",f4:"del equipo a Portugal en 2027",
+s_h:"Qué hacemos",s_p:"Cada propuesta se hace a medida de la fecha, el lugar y las horas. Los precios llevan factura e IVA claros.",
+s1h:"Fotografía de boda",s1p:"De los preparativos a la tarta. Reportaje espontáneo, retratos y fotos de familia, con galería online.",
+s2h:"Vídeo de boda",s2p:"Una película cinematográfica del día, con un teaser corto para redes sociales. El sello de Believi.",
+s3h:"Sesiones de fotos",s3p:"Preboda, familia o pareja, en varios temas, en Lisboa, Sintra, Cascais, Oporto o el Duero.",
+s4h:"Bodas de destino",s4p:"Para parejas de Brasil, Reino Unido, Irlanda, España y EE. UU. que eligen casarse en Portugal.",
+s5h:"Dron y extras",s5p:"Imágenes aéreas de la quinta, segundo fotógrafo, horas extra y álbumes impresos.",
+s6h:"Entrega sin complicaciones",s6p:"Edición del equipo de Believi, con galería, vídeo y álbum entregados sin otro viaje.",
+t_h:"Temporadas del equipo en Portugal, 2027",t_p:"El equipo de Believi viaja desde Brasil en ventanas fijas, con la agenda cerrada antes del viaje. Las sesiones entre semana cuestan menos que en fines de semana y festivos.",
+w1d:"24 al 31 de marzo",w1h:"Semana Santa",w1p:"Sesiones de familia, pareja y preboda para quien se casa en verano.",
+w2d:"27 de mayo al 27 de junio",w2h:"Primavera y Santos Populares",w2p:"Temporada alta de bodas, con sábados el 29 de mayo y el 5, 12, 19 y 26 de junio. Sesiones en los puentes del Corpus, el 10 de junio y San Juan.",
+w3d:"1 de octubre al 1 de noviembre",w3h:"Otoño",w3p:"Bodas de otoño, sesiones en la vendimia del Duero y sesiones de familia para Navidad.",
+t_n:"Fuera de estas fechas valoramos cada petición; el desplazamiento del equipo se presupuesta aparte.",
+h_h:"Cómo funciona",p1h:"Contacto",p1p:"Cuéntenos la fecha, el lugar y lo que busca.",p2h:"Propuesta",p2p:"Enviamos una propuesta a medida y agendamos una videollamada.",p3h:"Reserva",p3p:"La fecha queda asegurada con contrato y señal, con factura portuguesa.",p4h:"El día",p4p:"El equipo de Believi fotografía y graba su boda o sesión.",p5h:"Entrega",p5p:"Recibe la galería online, el vídeo y el álbum.",
+u1h:"Parejas en Portugal",u1p:"Portugueses y brasileños que viven aquí y quieren foto y vídeo en un mismo equipo.",u2h:"Parejas de Brasil",u2p:"Quien sueña con casarse en una quinta portuguesa, con un equipo que ya conoce de São Paulo.",u3h:"Parejas extranjeras",u3p:"Bodas de destino, con atención en inglés y español.",
+k_h:"Hablemos de su día",k_p:"Respondemos en portugués, inglés o español. Cuanto antes reserve, más fechas libres hay en las temporadas de 2027.",k_tel:"Móvil: +351 969 803 764",k_who:"Barraport Events, representante en Portugal",
+l1:"Nombre",l2:"Fecha prevista",l3:"Servicio",l4:"Lugar",l5:"Mensaje",o1:"Boda: foto y vídeo",o2:"Boda: solo foto",o3:"Sesión de fotos",o4:"Boda de destino",ph1:"Ej.: una quinta en Sintra",
+send:"Enviar por WhatsApp",fs:"Abre WhatsApp con su mensaje listo para enviar.",ft:"Representante exclusivo de Believi Focus en Portugal · Vieira de Leiria, Portugal"}
+};
+const pt={};
+document.querySelectorAll('[data-t]').forEach(e=>{pt[e.dataset.t]=e.textContent});
+document.querySelectorAll('[data-tp]').forEach(e=>{pt[e.dataset.tp]=e.placeholder});
+T.pt=pt;
+const names={pt:"pt-PT",en:"en",es:"es"};
+let cur="pt";
+function setLang(l){
+  if(!T[l])l="pt";cur=l;const d=T[l];
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=d[e.dataset.t];if(v)e.textContent=v});
+  document.querySelectorAll('[data-tp]').forEach(e=>{const v=d[e.dataset.tp];if(v)e.placeholder=v});
+  document.documentElement.lang=names[l];
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));
+  try{localStorage.setItem('bp-lang',l)}catch(e){}
+  build();
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+const send=document.getElementById('f-send');
+const lab={pt:["Olá! Pedido de orçamento","Nome","Data","Serviço","Local"],en:["Hi! Quote request","Name","Date","Service","Venue"],es:["¡Hola! Petición de presupuesto","Nombre","Fecha","Servicio","Lugar"]};
+function build(){
+  const g=id=>document.getElementById(id).value.trim();const L=lab[cur];
+  const s=document.getElementById('f-svc');
+  const lines=[L[0]+" (Barraport Events / Believi Focus), Denis Wilson"];
+  if(g('f-name'))lines.push(L[1]+": "+g('f-name'));
+  if(g('f-date'))lines.push(L[2]+": "+g('f-date'));
+  lines.push(L[3]+": "+s.options[s.selectedIndex].text);
+  if(g('f-place'))lines.push(L[4]+": "+g('f-place'));
+  if(g('f-msg'))lines.push("",g('f-msg'));
+  send.href="https://wa.me/351969803764?text="+encodeURIComponent(lines.join("\n"));
+}
+document.getElementById('f').addEventListener('input',build);
+document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
+let start="pt";
+try{start=localStorage.getItem('bp-lang')||""}catch(e){}
+if(!start){const n=(navigator.language||"pt").slice(0,2);start=n==="es"?"es":n==="pt"?"pt":"en"}
+setLang(start);
+}
+</script>
+</body>
+</html>
