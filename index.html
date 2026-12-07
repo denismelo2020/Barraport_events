@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barraport Events</title>
-<meta name="claude:search" content="Website da Barraport Events, representante em Portugal da Believi Focus, estúdio de fotografia e filme de casamento. Mostra serviços, temporadas de 2027, como funciona a reserva e um formulário de contacto por WhatsApp. Visual em tons pastel (rosa, azul-bebé, verde-salva, lilás) com ilustração de uma quinta ao entardecer, em português, inglês e espanhol.">
+<meta name="claude:search" content="Website da Barraport Events, representante em Portugal da Believi Focus, estúdio de fotografia e filme de casamento. Mostra serviços, pacotes a partir de 280 euros com pedido de orçamento, temporadas de 2027, como funciona a reserva e um formulário de contacto por WhatsApp. Visual em tons pastel (rosa, azul-bebé, verde-salva, lilás) com ilustração de uma quinta ao entardecer, em português, inglês e espanhol.">
 <meta name="description" content="Barraport Events: representante exclusivo da Believi Focus em Portugal. Fotografia e filme de casamento, sessões pré-casamento, família e casal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,6 +61,7 @@ a{color:inherit}
     <nav class="links" aria-label="Secções">
       <a href="#sobre" data-t="n1">Sobre</a>
       <a href="#servicos" data-t="n2">Serviços</a>
+      <a href="#pacotes" data-t="n5">Pacotes</a>
       <a href="#temporadas" data-t="n3">Temporadas 2027</a>
       <a href="#contacto" data-t="n4">Contacto</a>
     </nav>
@@ -220,6 +221,42 @@ a{color:inherit}
 </section>
 
 <style>
+.pk-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+.from{background:var(--tile);border-radius:999px;padding:12px 22px;font-size:17px;white-space:nowrap}
+.from b{font:600 30px "Cormorant Garamond",serif;color:var(--cob)}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.pk article{border:1.5px solid var(--line);border-radius:20px;padding:26px 24px;display:grid;gap:10px;grid-template-rows:auto auto 1fr auto;background:var(--bg)}
+.pk article:nth-child(6n+1){background:var(--tile)}.pk article:nth-child(6n+2){background:var(--blue)}.pk article:nth-child(6n+3){background:var(--sage)}.pk article:nth-child(6n+4){background:var(--lilac)}.pk article:nth-child(6n+5){background:var(--butter)}
+.pk h3{font-size:28px}
+.pk .tag{justify-self:start;font-size:13px;font-weight:600;background:var(--cob);color:light-dark(#fff,#2a2229);border-radius:999px;padding:3px 12px}
+.pk p{color:var(--soft);font-size:15px}
+.pk .btn{justify-self:start;margin-top:8px;background:var(--bg)}
+.pk-note{margin-top:20px;color:var(--soft);font-size:15px}
+@media(max-width:900px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pk{grid-template-columns:minmax(0,1fr)}.pk-head{grid-template-columns:minmax(0,1fr)}.from{justify-self:start}}
+</style>
+<section class="band" id="pacotes">
+  <div class="wrap">
+    <div class="pk-head">
+      <div style="display:grid;gap:12px">
+        <h2 data-t="k2_h">Pacotes</h2>
+        <p class="lead" data-t="k2_p">Pensados para casamentos portugueses, longos e cheios de família. Cada proposta é feita à medida da data, do local e das horas.</p>
+      </div>
+      <p class="from"><span data-t="from">Pacotes a partir de</span> <b>280 €</b></p>
+    </div>
+    <div class="pk">
+      <article><span></span><h3 data-t="q1h">Sessões</h3><p data-t="q1p">Pré-casamento, família ou casal. 1h a 1h30, cerca de 50 a 60 fotografias editadas.</p><button class="btn line" type="button" data-pkg="0" data-t="ask">Pedir orçamento</button></article>
+      <article><span></span><h3 data-t="q2h">Foto Essencial</h3><p data-t="q2p">Até 8 horas, cerimónia e copo d'água, galeria online.</p><button class="btn line" type="button" data-pkg="1" data-t="ask">Pedir orçamento</button></article>
+      <article><span></span><h3 data-t="q3h">Foto Clássico</h3><p data-t="q3p">Dia completo, dos preparativos ao bolo, com sessão pré-casamento incluída.</p><button class="btn line" type="button" data-pkg="2" data-t="ask">Pedir orçamento</button></article>
+      <article><span class="tag" data-t="pop">O mais procurado</span><h3 data-t="q4h">Foto + Filme</h3><p data-t="q4p">Dia completo com fotógrafo e videomaker, filme de 5 a 7 minutos e teaser para redes sociais.</p><button class="btn line" type="button" data-pkg="3" data-t="ask">Pedir orçamento</button></article>
+      <article><span></span><h3 data-t="q5h">Premium Foto + Filme</h3><p data-t="q5p">Equipa reforçada, sessão pré-casamento, álbum 30x30 e filme longo.</p><button class="btn line" type="button" data-pkg="4" data-t="ask">Pedir orçamento</button></article>
+      <article><span></span><h3 data-t="q6h">Casamento de destino</h3><p data-t="q6p">Para casais que vêm de fora, com atendimento em português, inglês ou espanhol.</p><button class="btn line" type="button" data-pkg="5" data-t="ask">Pedir orçamento</button></article>
+    </div>
+    <p class="pk-note" data-t="pkn">Desconto para sessões e casamentos em dias úteis. Deslocações fora das temporadas sob orçamento.</p>
+  </div>
+</section>
+
+<style>
 .seasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
 .season{border:1.5px solid var(--line);border-radius:20px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
 .season .tiles{height:56px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M14 3c3 5 3 7 0 11-3-4-3-6 0-11zm0 22c-3-5-3-7 0-11 3 4 3 6 0 11zM3 14c5-3 7-3 11 0-4 3-6 3-11 0zm22 0c-5 3-7 3-11 0 4-3 6-3 11 0z' fill='%23ffffff' opacity='.9'/%3E%3C/svg%3E")}
@@ -299,7 +336,7 @@ a{color:inherit}
 <section class="band" id="contacto">
   <div class="wrap contact">
     <div class="txt">
-      <h2 data-t="k_h">Vamos falar do seu dia</h2>
+      <h2 data-t="k_h">Peça o seu orçamento</h2>
       <p class="lead" data-t="k_p">Respondemos em português, inglês ou espanhol. Quanto mais cedo reservar, mais datas temos livres nas temporadas de 2027.</p>
       <div class="direct">
         <p class="who-c"><b>Denis Wilson</b><br><span data-t="k_who">Barraport Events, representante em Portugal</span></p>
@@ -309,15 +346,21 @@ a{color:inherit}
     </div>
     <form class="form" id="f" novalidate>
       <label><span data-t="l1">Nome</span><input id="f-name" autocomplete="name"></label>
-      <label><span data-t="l2">Data prevista</span><input id="f-date" type="date"></label>
-      <label><span data-t="l3">Serviço</span>
+      <label><span data-t="l6">Email</span><input id="f-mail" type="email" autocomplete="email"></label>
+      <label><span data-t="l7">Telemóvel</span><input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label><span data-t="l2">Data do evento</span><input id="f-date" type="date"></label>
+      <label><span data-t="l3">Pacote</span>
         <select id="f-svc">
-          <option data-t="o1">Casamento: foto e filme</option>
-          <option data-t="o2">Casamento: só foto</option>
-          <option data-t="o3">Sessão fotográfica</option>
-          <option data-t="o4">Casamento de destino</option>
+          <option data-t="q1h">Sessões</option>
+          <option data-t="q2h">Foto Essencial</option>
+          <option data-t="q3h">Foto Clássico</option>
+          <option data-t="q4h">Foto + Filme</option>
+          <option data-t="q5h">Premium Foto + Filme</option>
+          <option data-t="q6h">Casamento de destino</option>
+          <option data-t="o5">Ainda não sei</option>
         </select></label>
-      <label><span data-t="l4">Local</span><input id="f-place" data-tp="ph1" placeholder="Ex.: quinta em Sintra"></label>
+      <label><span data-t="l8">Número de convidados</span><input id="f-guests" type="number" min="0" inputmode="numeric"></label>
+      <label class="full"><span data-t="l4">Local ou quinta</span><input id="f-place" data-tp="ph1" placeholder="Ex.: quinta em Sintra"></label>
       <label class="full"><span data-t="l5">Mensagem</span><textarea id="f-msg"></textarea></label>
       <a class="btn fill full" id="f-send" href="https://wa.me/351969803764" target="_blank" rel="noopener" data-t="send">Enviar pelo WhatsApp</a>
       <small class="full" data-t="fs">Abre o WhatsApp com a sua mensagem pronta a enviar.</small>
@@ -341,7 +384,7 @@ a{color:inherit}
 <script>
 {
 const T={
-en:{rep:"Believi Focus representative in Portugal",n1:"About",n2:"Services",n3:"2027 seasons",n4:"Contact",
+en:{rep:"Believi Focus representative in Portugal",n1:"About",n2:"Services",n3:"2027 seasons",n4:"Contact",n5:"Packages",
 h1:"Wedding photography and film with a Brazilian eye, in Portugal",
 hl:"Barraport Events is the exclusive representative of Believi Focus, a São Paulo studio with 15 years of wedding reportage in photo and video. We handle everything here: quotes, contract, invoice and scheduling.",
 c1:"Request a quote",c2:"See 2027 dates",cap:"Illustration · wedding portfolio coming soon",
@@ -363,10 +406,10 @@ w3d:"1 October to 1 November",w3h:"Autumn",w3p:"Autumn weddings, Douro harvest s
 t_n:"Outside these dates we look at each request; the team's travel is quoted separately.",
 h_h:"How it works",p1h:"Contact",p1p:"Tell us the date, venue and what you have in mind.",p2h:"Proposal",p2p:"We send a tailored proposal and book a video call.",p3h:"Booking",p3p:"Your date is secured with a contract and deposit, with a Portuguese invoice.",p4h:"The day",p4p:"The Believi team photographs and films your wedding or session.",p5h:"Delivery",p5p:"You receive the online gallery, the film and the album.",
 u1h:"Couples in Portugal",u1p:"Portuguese and Brazilian couples living here who want photo and film by one team.",u2h:"Couples from Brazil",u2p:"Those dreaming of a Portuguese quinta, with a team they know from São Paulo.",u3h:"International couples",u3p:"Destination weddings, with service in English and Spanish.",
-k_h:"Let's talk about your day",k_p:"We reply in Portuguese, English or Spanish. The earlier you book, the more dates are free in the 2027 seasons.",k_tel:"Phone: +351 969 803 764",k_who:"Barraport Events, representative in Portugal",
-l1:"Name",l2:"Expected date",l3:"Service",l4:"Venue",l5:"Message",o1:"Wedding: photo and film",o2:"Wedding: photo only",o3:"Photo session",o4:"Destination wedding",ph1:"E.g. a quinta in Sintra",
+k_h:"Request your quote",k_p:"We reply in Portuguese, English or Spanish. The earlier you book, the more dates are free in the 2027 seasons.",k_tel:"Phone: +351 969 803 764",k_who:"Barraport Events, representative in Portugal",
+k2_h:"Packages",k2_p:"Designed for Portuguese weddings: long days, full of family. Every proposal is tailored to the date, venue and hours.",from:"Packages from",q1h:"Sessions",q1p:"Engagement, family or couple. 1 to 1.5 hours, about 50 to 60 edited photos.",q2h:"Photo Essential",q2p:"Up to 8 hours, ceremony and reception, online gallery.",q3h:"Photo Classic",q3p:"Full day, from getting ready to the cake, with an engagement session included.",q4h:"Photo + Film",q4p:"Full day with photographer and videographer, a 5 to 7 minute film and a social media teaser.",q5h:"Premium Photo + Film",q5p:"Larger team, engagement session, 30x30 album and long film.",q6h:"Destination wedding",q6p:"For couples coming from abroad, with service in Portuguese, English or Spanish.",pop:"Most popular",ask:"Request a quote",pkn:"Discounts for weekday sessions and weddings. Travel outside the seasons quoted separately.",l6:"Email",l7:"Phone",l8:"Number of guests",o5:"Not sure yet",l1:"Name",l2:"Event date",l3:"Package",l4:"Venue or quinta",l5:"Message",o1:"Wedding: photo and film",o2:"Wedding: photo only",o3:"Photo session",o4:"Destination wedding",ph1:"E.g. a quinta in Sintra",
 send:"Send via WhatsApp",fs:"Opens WhatsApp with your message ready to send.",ft:"Exclusive representative of Believi Focus in Portugal · Vieira de Leiria, Portugal"},
-es:{rep:"Representante de Believi Focus en Portugal",n1:"Quiénes somos",n2:"Servicios",n3:"Temporadas 2027",n4:"Contacto",
+es:{rep:"Representante de Believi Focus en Portugal",n1:"Quiénes somos",n2:"Servicios",n3:"Temporadas 2027",n4:"Contacto",n5:"Paquetes",
 h1:"Fotografía y vídeo de boda con mirada brasileña, en Portugal",
 hl:"Barraport Events representa en exclusiva a Believi Focus, estudio de São Paulo con 15 años de reportajes de boda en foto y vídeo. Nos encargamos de todo aquí: presupuesto, contrato, factura y agenda.",
 c1:"Pedir presupuesto",c2:"Ver fechas de 2027",cap:"Ilustración · portafolio de bodas próximamente",
@@ -388,8 +431,8 @@ w3d:"1 de octubre al 1 de noviembre",w3h:"Otoño",w3p:"Bodas de otoño, sesiones
 t_n:"Fuera de estas fechas valoramos cada petición; el desplazamiento del equipo se presupuesta aparte.",
 h_h:"Cómo funciona",p1h:"Contacto",p1p:"Cuéntenos la fecha, el lugar y lo que busca.",p2h:"Propuesta",p2p:"Enviamos una propuesta a medida y agendamos una videollamada.",p3h:"Reserva",p3p:"La fecha queda asegurada con contrato y señal, con factura portuguesa.",p4h:"El día",p4p:"El equipo de Believi fotografía y graba su boda o sesión.",p5h:"Entrega",p5p:"Recibe la galería online, el vídeo y el álbum.",
 u1h:"Parejas en Portugal",u1p:"Portugueses y brasileños que viven aquí y quieren foto y vídeo en un mismo equipo.",u2h:"Parejas de Brasil",u2p:"Quien sueña con casarse en una quinta portuguesa, con un equipo que ya conoce de São Paulo.",u3h:"Parejas extranjeras",u3p:"Bodas de destino, con atención en inglés y español.",
-k_h:"Hablemos de su día",k_p:"Respondemos en portugués, inglés o español. Cuanto antes reserve, más fechas libres hay en las temporadas de 2027.",k_tel:"Móvil: +351 969 803 764",k_who:"Barraport Events, representante en Portugal",
-l1:"Nombre",l2:"Fecha prevista",l3:"Servicio",l4:"Lugar",l5:"Mensaje",o1:"Boda: foto y vídeo",o2:"Boda: solo foto",o3:"Sesión de fotos",o4:"Boda de destino",ph1:"Ej.: una quinta en Sintra",
+k_h:"Pida su presupuesto",k_p:"Respondemos en portugués, inglés o español. Cuanto antes reserve, más fechas libres hay en las temporadas de 2027.",k_tel:"Móvil: +351 969 803 764",k_who:"Barraport Events, representante en Portugal",
+k2_h:"Paquetes",k2_p:"Pensados para bodas portuguesas, largas y llenas de familia. Cada propuesta se hace a medida de la fecha, el lugar y las horas.",from:"Paquetes desde",q1h:"Sesiones",q1p:"Preboda, familia o pareja. De 1 h a 1 h 30, unas 50 a 60 fotos editadas.",q2h:"Foto Esencial",q2p:"Hasta 8 horas, ceremonia y banquete, galería online.",q3h:"Foto Clásico",q3p:"Día completo, de los preparativos a la tarta, con sesión preboda incluida.",q4h:"Foto + Vídeo",q4p:"Día completo con fotógrafo y videógrafo, película de 5 a 7 minutos y teaser para redes.",q5h:"Premium Foto + Vídeo",q5p:"Equipo reforzado, sesión preboda, álbum 30x30 y película larga.",q6h:"Boda de destino",q6p:"Para parejas que vienen de fuera, con atención en portugués, inglés o español.",pop:"El más pedido",ask:"Pedir presupuesto",pkn:"Descuento para sesiones y bodas entre semana. Desplazamientos fuera de las temporadas bajo presupuesto.",l6:"Email",l7:"Móvil",l8:"Número de invitados",o5:"Aún no lo sé",l1:"Nombre",l2:"Fecha del evento",l3:"Paquete",l4:"Lugar o quinta",l5:"Mensaje",o1:"Boda: foto y vídeo",o2:"Boda: solo foto",o3:"Sesión de fotos",o4:"Boda de destino",ph1:"Ej.: una quinta en Sintra",
 send:"Enviar por WhatsApp",fs:"Abre WhatsApp con su mensaje listo para enviar.",ft:"Representante exclusivo de Believi Focus en Portugal · Vieira de Leiria, Portugal"}
 };
 const pt={};
@@ -409,19 +452,23 @@ function setLang(l){
 }
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 const send=document.getElementById('f-send');
-const lab={pt:["Olá! Pedido de orçamento","Nome","Data","Serviço","Local"],en:["Hi! Quote request","Name","Date","Service","Venue"],es:["¡Hola! Petición de presupuesto","Nombre","Fecha","Servicio","Lugar"]};
+const lab={pt:["Olá! Pedido de orçamento","Nome","Data","Pacote","Local","Email","Telemóvel","Convidados"],en:["Hi! Quote request","Name","Date","Package","Venue","Email","Phone","Guests"],es:["¡Hola! Petición de presupuesto","Nombre","Fecha","Paquete","Lugar","Email","Móvil","Invitados"]};
 function build(){
   const g=id=>document.getElementById(id).value.trim();const L=lab[cur];
   const s=document.getElementById('f-svc');
   const lines=[L[0]+" (Barraport Events / Believi Focus), Denis Wilson"];
   if(g('f-name'))lines.push(L[1]+": "+g('f-name'));
+  if(g('f-mail'))lines.push(L[5]+": "+g('f-mail'));
+  if(g('f-tel'))lines.push(L[6]+": "+g('f-tel'));
   if(g('f-date'))lines.push(L[2]+": "+g('f-date'));
+  if(g('f-guests'))lines.push(L[7]+": "+g('f-guests'));
   lines.push(L[3]+": "+s.options[s.selectedIndex].text);
   if(g('f-place'))lines.push(L[4]+": "+g('f-place'));
   if(g('f-msg'))lines.push("",g('f-msg'));
   send.href="https://wa.me/351969803764?text="+encodeURIComponent(lines.join("\n"));
 }
 document.getElementById('f').addEventListener('input',build);
+document.querySelectorAll('[data-pkg]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('f-svc').selectedIndex=+b.dataset.pkg;build();document.getElementById('contacto').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('f-name').focus({preventScroll:true}),500)}));
 document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
 let start="pt";
 try{start=localStorage.getItem('bp-lang')||""}catch(e){}
